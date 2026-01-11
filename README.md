@@ -118,6 +118,6 @@ This project is suitable for:
 
 ---
 
-## Author
+## Sarim ghori
 
 Developed as a learning project using PHP and MySQL.
